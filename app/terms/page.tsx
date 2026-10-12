@@ -4,16 +4,16 @@ export default function TermsPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--teal)]">Terms of Service</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: July 31, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 20, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Acceptance of Terms</h2>
-        <p>By accessing or using the Terra Bath website ("Site") operated by {siteConfig.legal.companyName} ("we," "us," "our"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the Site.</p>
+        <p>By accessing or using the JOHN VARELIX website (&quot;Site&quot;) operated by {siteConfig.legal.companyName} (&quot;we,&quot; &quot;us,&quot; &quot;our&quot;), you agree to be bound by these Terms of Service (&quot;Terms&quot;). If you do not agree to these Terms, please do not use the Site.</p>
 
         <h2>2. Eligibility</h2>
         <p>You must be at least 18 years old to use this Site. By using the Site, you represent and warrant that you are at least 18 and legally capable of entering into binding contracts.</p>
 
-        <h2>3. Development Preview Notice</h2>
-        <p>This Site is a development preview. No real orders are processed, no payments are collected, and no products are shipped. Any checkout functionality is for demonstration purposes only.</p>
+        <h2>3. Online Payment Availability</h2>
+        <p>Online payments are not yet enabled. Products may be added to the cart and checkout details reviewed, but no order is submitted or payment collected until payment services become available.</p>
 
         <h2>4. Account Registration</h2>
         <p>You may browse and purchase products as a guest. If you choose to create an account, you agree to provide accurate and complete information and to update your information to keep it accurate. You are responsible for safeguarding your password.</p>
@@ -22,7 +22,7 @@ export default function TermsPage() {
         <p>We strive to display products and prices accurately. However, we do not warrant that product descriptions, pricing, or availability are accurate, complete, or current. All products are subject to availability. We reserve the right to correct errors and modify prices without notice.</p>
 
         <h2>6. Orders</h2>
-        <p>All orders placed through this Site are subject to acceptance and availability. We reserve the right to refuse or cancel any order at any time. In development preview mode, no orders are actually fulfilled.</p>
+        <p>All orders placed through this Site are subject to acceptance and availability. We reserve the right to refuse or cancel any order at any time. Orders cannot currently be submitted while online payments are unavailable.</p>
 
         <h2>7. Shipping</h2>
         <p>We ship to addresses within the United States only. Shipping rates and delivery times are described in our <a href="/shipping" className="link-underline">Shipping Policy</a>. We are not liable for shipping delays caused by carriers.</p>
@@ -40,13 +40,13 @@ export default function TermsPage() {
         <p>If you submit reviews, comments, or other content, you grant us a non-exclusive, royalty-free, perpetual, irrevocable, and fully sublicensable right to use, reproduce, modify, adapt, publish, translate, and distribute such content in any media. You represent that you own or have the necessary rights to submit the content.</p>
 
         <h2>12. Prohibited Conduct</h2>
-        <p>You agree not to: (a) use the Site for any unlawful purpose; (b) interfere with or disrupt the Site; (c) attempt to gain unauthorized access to any portion of the Site; (d) use automated scripts or bots to access the Site; (e) collect personal information about other users.</p>
+        <p>You agree not to: (a) use the Site for any unlawful purpose; (b) interfere with or disrupt the Site; (c) attempt to gain unauthorized access to any portion of the Site; (d) use automated tools to disrupt the Site; (e) collect personal information about other users.</p>
 
         <h2>13. Third-Party Links</h2>
         <p>The Site may contain links to third-party websites. We are not responsible for the content or practices of third-party sites. Accessing third-party links is at your own risk.</p>
 
         <h2>14. Disclaimer of Warranties</h2>
-        <p>The Site and products are provided "AS IS" and "AS AVAILABLE" without warranties of any kind, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not warrant that the Site will be uninterrupted or error-free.</p>
+        <p>The Site and products are provided &quot;AS IS&quot; and &quot;AS AVAILABLE&quot; without warranties of any kind, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not warrant that the Site will be uninterrupted or error-free.</p>
 
         <h2>15. Limitation of Liability</h2>
         <p>To the maximum extent permitted by law, {siteConfig.legal.companyName} shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising out of or related to your use of the Site or products. Our total liability for any claim shall not exceed the amount you paid for the product(s) giving rise to the claim, or $100, whichever is greater.</p>
@@ -55,10 +55,10 @@ export default function TermsPage() {
         <p>You agree to indemnify and hold harmless {siteConfig.legal.companyName}, its officers, directors, employees, and agents from any claim, demand, or damages arising out of your use of the Site, your violation of these Terms, or your infringement of any third-party rights.</p>
 
         <h2>17. Dispute Resolution — Binding Arbitration</h2>
-        <p>Any dispute or claim arising out of or relating to these Terms or your use of the Site shall be resolved by binding arbitration administered by JAMS (Judicial Arbitration and Mediation Services) in accordance with its Streamlined Arbitration Rules. The arbitration shall be conducted in {siteConfig.legal.state}. The arbitrator's award shall be final and binding, and judgment may be entered in any court of competent jurisdiction.</p>
+        <p>Any dispute or claim arising out of or relating to these Terms or your use of the Site shall be resolved by binding arbitration administered by JAMS (Judicial Arbitration and Mediation Services) in accordance with its Streamlined Arbitration Rules. The arbitration shall be conducted in {siteConfig.legal.state}. The arbitrator&apos;s award shall be final and binding, and judgment may be entered in any court of competent jurisdiction.</p>
 
         <h2>18. Class Action Waiver</h2>
-        <p>You and {siteConfig.legal.companyName} agree that each party may bring claims against the other only in an individual capacity and not as a plaintiff or class member in any purported class, consolidated, or representative action. The arbitrator may not consolidate more than one person's claims and may not otherwise preside over any form of a representative or class proceeding.</p>
+        <p>You and {siteConfig.legal.companyName} agree that each party may bring claims against the other only in an individual capacity and not as a plaintiff or class member in any purported class, consolidated, or representative action. The arbitrator may not consolidate more than one person&apos;s claims and may not otherwise preside over any form of a representative or class proceeding.</p>
 
         <h2>19. Governing Law and FAA</h2>
         <p>These Terms shall be governed by the laws of the {siteConfig.legal.governingLaw}, without regard to conflict of law principles. The Federal Arbitration Act (9 U.S.C. §§ 1-16) governs the interpretation and enforcement of the arbitration provision. If arbitration is deemed unenforceable for any claim, that claim shall be resolved in the state or federal courts located in {siteConfig.legal.state}.</p>
@@ -73,9 +73,9 @@ export default function TermsPage() {
         <p>We use only necessary cookies for cart and session functionality. See our <a href="/cookie-policy" className="link-underline">Cookie Policy</a> for details.</p>
 
         <h2>23. California Consumer Privacy</h2>
-        <p>California residents have specific rights under CCPA and CPRA. See our <a href="/privacy#ccpa" className="link-underline">Privacy Policy</a> for details. California residents may also exercise their right to opt out of the sale of personal information by visiting our "Do Not Sell My Info" link in the footer.</p>
+        <p>California residents have specific rights under CCPA and CPRA. See our <a href="/privacy#ccpa" className="link-underline">Privacy Policy</a> for details. California residents may also exercise their right to opt out of the sale of personal information by visiting our &quot;Do Not Sell My Info&quot; link in the footer.</p>
 
-        <h2>24. Children's Privacy (COPPA)</h2>
+        <h2>24. Children&apos;s Privacy (COPPA)</h2>
         <p>This Site is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us at {siteConfig.email} and we will delete it.</p>
 
         <h2>25. CAN-SPAM Compliance</h2>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Check, CreditCard, Truck, User as UserIcon, AlertCircle, Loader2 } from "lucide-react";
+import { Check, CreditCard, Truck, User as UserIcon, AlertCircle } from "lucide-react";
 import { useCartStore } from "@/lib/store/cart";
 import { useAuthStore } from "@/lib/store/auth";
 import { formatPrice } from "@/lib/format";
@@ -12,11 +12,9 @@ interface ContactInfo { email: string; firstName: string; lastName: string; phon
 interface ShippingInfo { address: string; apartment: string; city: string; state: string; zip: string; }
 
 export default function CheckoutPage() {
-  const { items, subtotal, clear } = useCartStore();
+  const { items, subtotal } = useCartStore();
   const { user, isAuthenticated } = useAuthStore();
   const [step, setStep] = useState(1);
-  const [submitted, setSubmitted] = useState(false);
-  const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
   const [contact, setContact] = useState<ContactInfo>({
@@ -32,25 +30,6 @@ export default function CheckoutPage() {
   const total = subtotal();
   const shippingCost = total >= siteConfig.shipping.freeThreshold * 100 ? 0 : siteConfig.shipping.standardRate * 100;
   const grandTotal = total + shippingCost;
-
-  if (submitted) {
-    return (
-      <div className="mx-auto flex min-h-[60vh] max-w-2xl flex-col items-center justify-center px-4 text-center">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[var(--accent-glow)]">
-          <Check size={32} className="text-[var(--accent)]" />
-        </div>
-        <h1 className="mt-4 font-[var(--font-display)] text-2xl font-semibold text-[var(--teal)]">Demo order placed</h1>
-        <p className="mt-2 max-w-md text-sm text-[var(--text-secondary)]">
-          This is a development preview. No payment was processed and no order was shipped.
-          Do not enter real payment information.
-        </p>
-        <div className="mt-6 flex gap-3">
-          <Link href="/shop" className="btn-primary rounded-full px-6 py-3 text-sm">Continue Shopping</Link>
-          {isAuthenticated && <Link href="/account" className="btn-ghost rounded-full px-6 py-3 text-sm">View Account</Link>}
-        </div>
-      </div>
-    );
-  }
 
   if (items.length === 0) {
     return (
@@ -86,20 +65,11 @@ export default function CheckoutPage() {
     return true;
   };
 
-  const handlePlaceOrder = () => {
-    setLoading(true);
-    setError("");
-    setTimeout(() => {
-      setLoading(false);
-      clear();
-      setSubmitted(true);
-    }, 1500);
-  };
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
       <div className="mb-4 rounded-lg bg-[var(--accent-glow)] px-4 py-3 text-sm text-[var(--teal)]">
-        Development preview — no payment is processed. Do not enter real payment information.
+        Online payments are not yet available. Browse products, build your cart, and review checkout details. No payment or order is submitted.
       </div>
 
       <h1 className="font-[var(--font-display)] text-3xl font-semibold text-[var(--teal)]">Checkout</h1>
@@ -235,14 +205,11 @@ export default function CheckoutPage() {
                 </div>
               </div>
 
-              <p className="text-xs text-[var(--text-muted)]">By placing this demo order you acknowledge that no payment will be processed and no items will be shipped.</p>
+              <p className="text-xs text-[var(--text-muted)]">Online payments are not yet available. Your cart will remain saved. Contact support@johnvarelix.com with product questions.</p>
 
               <div className="flex gap-3">
-                <button onClick={() => setStep(2)} className="btn-ghost rounded-full px-6 py-3 text-sm" disabled={loading}>Back</button>
-                <button onClick={handlePlaceOrder} disabled={loading} className="btn-primary flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm disabled:opacity-60">
-                  {loading && <Loader2 size={16} className="animate-spin" />}
-                  {loading ? "Placing order..." : "Place Demo Order"}
-                </button>
+                <button onClick={() => setStep(2)} className="btn-ghost rounded-full px-6 py-3 text-sm">Back</button>
+                <button disabled className="btn-primary rounded-full px-6 py-3 text-sm disabled:opacity-60">Payment coming soon</button>
               </div>
             </div>
           )}
@@ -270,7 +237,7 @@ export default function CheckoutPage() {
                 <span className="font-medium text-[var(--teal)]">Standard (3-5 days)</span>
                 <span className="font-semibold">{shippingCost === 0 ? "Free" : formatPrice(shippingCost)}</span>
               </label>
-              <p className="text-xs text-[var(--text-muted)]">Expedited and overnight options available at next step in production.</p>
+              <p className="text-xs text-[var(--text-muted)]">Shipping options will be confirmed when online ordering opens.</p>
             </div>
           </div>
 

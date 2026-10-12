@@ -1,0 +1,644 @@
+[
+  {
+    "path": "build-state.json",
+    "size": 2523,
+    "sha256": "951ad9e8b052c2d233439dd6f024eb0b1aaaebc3ebcbbe13042dc95debdf0a10",
+    "repository_path": "deployment/build-state.json"
+  },
+  {
+    "path": "catalog-verification.json",
+    "size": 899,
+    "sha256": "c2d8d3b3dafbfadd1fbb8ce4e330dd832e2c208b28551a1bdb43d06e5ba95520",
+    "repository_path": "deployment/catalog-verification.json"
+  },
+  {
+    "path": "clean-catalog.py",
+    "size": 6403,
+    "sha256": "965ee725424cde968e6e0c15e82c4b928d54ba154fafa5668bad13bbbe888a83",
+    "repository_path": "deployment/clean-catalog.py"
+  },
+  {
+    "path": "deploy-activate.sh",
+    "size": 3880,
+    "sha256": "9c08fbb61282bef6163753f8400d1e742d970b5caef76ba727772e09a851f81c",
+    "repository_path": "deployment/deploy-activate.sh"
+  },
+  {
+    "path": "deploy-bootstrap.sh",
+    "size": 1253,
+    "sha256": "c0c683c3b8a1cf74579e0e8ecd011b8721d35be4a4f1b60462a198d6aa57c95f",
+    "repository_path": "deployment/deploy-bootstrap.sh"
+  },
+  {
+    "path": "deploy-maintenance.sh",
+    "size": 1833,
+    "sha256": "8bd3888d09781d8ce0c7e35d0bddc97ba94cfc16c69c5f75e8282f852e45db6b",
+    "repository_path": "deployment/deploy-maintenance.sh"
+  },
+  {
+    "path": "DEPLOYMENT-HANDOFF.md",
+    "size": 8768,
+    "sha256": "4d1d466a5e9aad5904c7cec2cd4bebb32c2af1fa9ab794581566290c4c2679a7",
+    "repository_path": "deployment/DEPLOYMENT-HANDOFF.md"
+  },
+  {
+    "path": "DNS-CONFIG.md",
+    "size": 1937,
+    "sha256": "4daee534c1528ca9dfcedd96bc3e7cd67c3ac4dc283735e3c95cd25e5dd4f4f1",
+    "repository_path": "deployment/DNS-CONFIG.md"
+  },
+  {
+    "path": "dns-records.json",
+    "size": 2369,
+    "sha256": "e70d1915687dd3afb85a998eddffdb38191c509addd168af9a8d0c9c6dcd0a9d",
+    "repository_path": "deployment/dns-records.json"
+  },
+  {
+    "path": "HANDOFF.md",
+    "size": 19358,
+    "sha256": "cdc834654ed35c222ca5431532df1edf04af5be099c8b443ed5359afeddebfd1",
+    "repository_path": "deployment/HANDOFF.md"
+  },
+  {
+    "path": "johnvarelix-release-20260920-final.tar.gz",
+    "size": 2979567,
+    "sha256": "82302e3f53202329283e9902236576f439d634006978e6e20f24d06e66946627",
+    "repository_path": "deployment/johnvarelix-release-20260920-final.tar.gz"
+  },
+  {
+    "path": "johnvarelix-release-20260920.tar.gz",
+    "size": 3094917,
+    "sha256": "caceb6f49d71f3073122dc64fe21b7e9b501a421cf0388524b28c532235f5507",
+    "repository_path": "deployment/johnvarelix-release-20260920.tar.gz"
+  },
+  {
+    "path": "johnvarelix-release-20260921.tar.gz",
+    "size": 2980398,
+    "sha256": "d999755bcd5659ceedd4a61682bdc0060b024ba933379629c06c6661aace4ece",
+    "repository_path": "deployment/johnvarelix-release-20260921.tar.gz"
+  },
+  {
+    "path": "smoke-account-first.txt",
+    "size": 45,
+    "sha256": "24d6a824ffc8a544a471a173dca3f8abfa6d461a72aed1328d99465b8b0499c1",
+    "repository_path": "deployment/smoke-account-first.txt"
+  },
+  {
+    "path": "smoke-account.txt",
+    "size": 45,
+    "sha256": "32f1f843a32a8e9676de38bf7738259c3b58746af6b6eb04969bddba3e42c91f",
+    "repository_path": "deployment/smoke-account.txt"
+  },
+  {
+    "path": "smoke-accounts.txt",
+    "size": 94,
+    "sha256": "da6e11a690741e7455493b63945403ec239d39fb776dcf7ca8fec9c70adfd738",
+    "repository_path": "deployment/smoke-accounts.txt"
+  },
+  {
+    "path": "smoke-auth.py",
+    "size": 1866,
+    "sha256": "b8f918ca60ac56d4d5eea4687551e9e625bd1afc1743300ee6a11a07bec484f0",
+    "repository_path": "deployment/smoke-auth.py"
+  },
+  {
+    "path": "supplier-detail.json",
+    "size": 53259,
+    "sha256": "6527d50bf5b614fd23acd9cafbacd2d31388afc8d1aa50c7a4bb0a59cfb518b1",
+    "repository_path": "deployment/supplier-detail.json"
+  },
+  {
+    "path": "supplier-necessaire.json",
+    "size": 630949,
+    "sha256": "ed89a5302d849f6a76dc36aeb7fe20a32da6dbd205932e3df1203407a3fe581e",
+    "repository_path": "deployment/supplier-necessaire.json"
+  },
+  {
+    "path": "supplier-uncommonjames.json",
+    "size": 2141106,
+    "sha256": "d96af7545ccc03dcd328ff41e4ef1cbabf8a8d03db68325be364086ab4611da5",
+    "repository_path": "deployment/supplier-uncommonjames.json"
+  },
+  {
+    "path": "nextjs/.gitignore",
+    "size": 179,
+    "sha256": "8325e9c61131524ce86c81996ca142a6f3b1734d38a61ee7c82d91adf9190034",
+    "repository_path": ".gitignore"
+  },
+  {
+    "path": "nextjs/audit-variants.cjs",
+    "size": 2551,
+    "sha256": "0ba006f0e20700148603db6718544fd25f8590da83c7a61e78f1b3f969bb180f",
+    "repository_path": "audit-variants.cjs"
+  },
+  {
+    "path": "nextjs/audit.cjs",
+    "size": 5569,
+    "sha256": "4df93a315c9b7f5f7838d4f22fbd9435bae2f0938d0a7e0633652d331c94386c",
+    "repository_path": "audit.cjs"
+  },
+  {
+    "path": "nextjs/audit2.cjs",
+    "size": 11714,
+    "sha256": "7460e0c169f99f2d435e2363d3fc417ae07f1ef88fa7261fd4453c0751f4b7a1",
+    "repository_path": "audit2.cjs"
+  },
+  {
+    "path": "nextjs/check-current.cjs",
+    "size": 734,
+    "sha256": "8bee2adfba7a88700e40eb2390d251b9ba8e9fa9c11b34f9063905d0017afad4",
+    "repository_path": "check-current.cjs"
+  },
+  {
+    "path": "nextjs/check.cjs",
+    "size": 3991,
+    "sha256": "f9437100df8f84d734ab35e916a202a363767c3d6229232b97a6ef025629a7d6",
+    "repository_path": "check.cjs"
+  },
+  {
+    "path": "nextjs/clean-and-fetch.cjs",
+    "size": 12824,
+    "sha256": "2feca6f35e155f4de35b1f8051083c96435ac29b61eaaeba3d80f34169dbb860",
+    "repository_path": "clean-and-fetch.cjs"
+  },
+  {
+    "path": "nextjs/count.cjs",
+    "size": 367,
+    "sha256": "f096bd844ab1ba9be591b4f0689e552a36fee27af136b3c1ec94c7fb2e9bb98c",
+    "repository_path": "count.cjs"
+  },
+  {
+    "path": "nextjs/enrich-products.cjs",
+    "size": 4210,
+    "sha256": "97e5741cd5001938aff51fd83031274ba5e8e0a3c104c818deaeed4510f88850",
+    "repository_path": "enrich-products.cjs"
+  },
+  {
+    "path": "nextjs/eslint.config.mjs",
+    "size": 400,
+    "sha256": "6a59f8484d254ac1ebb18dae07f3ef735b653d924a9c433868eb4df689ebc14a",
+    "repository_path": "eslint.config.mjs"
+  },
+  {
+    "path": "nextjs/fetch-final.cjs",
+    "size": 9603,
+    "sha256": "03718887ea737a513a5b3f528d966c88d68e09eff1646f03455c4b902eb57bae",
+    "repository_path": "fetch-final.cjs"
+  },
+  {
+    "path": "nextjs/fetch-more.cjs",
+    "size": 7975,
+    "sha256": "5e43c86ae5268f784a9cf1fa70f4ef339d78bd862d9edfcbb32b97768900a16d",
+    "repository_path": "fetch-more.cjs"
+  },
+  {
+    "path": "nextjs/fetch-products.cjs",
+    "size": 7593,
+    "sha256": "8fc1eb19fdcd8aa6d3e1714d4e003aeca19bb101073b169889fda74c55b813bc",
+    "repository_path": "fetch-products.cjs"
+  },
+  {
+    "path": "nextjs/fetch-real.cjs",
+    "size": 7830,
+    "sha256": "1aeb7cec03b6e10ef2752630e341a72ed9becc9ec81fa413b65044d89e4397cf",
+    "repository_path": "fetch-real.cjs"
+  },
+  {
+    "path": "nextjs/fix-categories.cjs",
+    "size": 1186,
+    "sha256": "7358d6386e15055542a7923d4111a271bfbd7b9d2a27a7afd9847fe74718fa40",
+    "repository_path": "fix-categories.cjs"
+  },
+  {
+    "path": "nextjs/fix-products-v2.cjs",
+    "size": 5278,
+    "sha256": "13e40abad151cdf2d6ed48d67e36378bfa14dbf14ed57fcf7f63a9d35eb89486",
+    "repository_path": "fix-products-v2.cjs"
+  },
+  {
+    "path": "nextjs/fix-products.cjs",
+    "size": 4450,
+    "sha256": "c50ec9ee9980170993788ce9550ef78c16695216c84552e42d89cede51aa62e1",
+    "repository_path": "fix-products.cjs"
+  },
+  {
+    "path": "nextjs/fix-variants-v2.cjs",
+    "size": 6307,
+    "sha256": "f1bc5638f1ea6636e72b4b6c78e87bf132e3f84baabf0f40b7ebe483147eb3db",
+    "repository_path": "fix-variants-v2.cjs"
+  },
+  {
+    "path": "nextjs/fix-variants.cjs",
+    "size": 6341,
+    "sha256": "55408103b9df29855f6c5aeddefb2399d2865894162ef2e15b61d8de2c99385b",
+    "repository_path": "fix-variants.cjs"
+  },
+  {
+    "path": "nextjs/next.config.ts",
+    "size": 374,
+    "sha256": "2499d9b89df981b8499af3b2403ad7fb9621fe4c743451e5d135459bb761e428",
+    "repository_path": "next.config.ts"
+  },
+  {
+    "path": "nextjs/package-lock.json",
+    "size": 158622,
+    "sha256": "b0a0750eef47bbc8d45e0097e628203da3c97e3f9510c0e57059ccc130780cdb",
+    "repository_path": "package-lock.json"
+  },
+  {
+    "path": "nextjs/package.json",
+    "size": 893,
+    "sha256": "e19570fd8b4959f304aa22ed2bc4c2e9fc647658cfbb02a280bc4bff9de7a8b6",
+    "repository_path": "package.json"
+  },
+  {
+    "path": "nextjs/postcss.config.mjs",
+    "size": 145,
+    "sha256": "861f4f6c79f2781dc713f9bd0f2396a1cdf19f4891f67119aedea8612676da1e",
+    "repository_path": "postcss.config.mjs"
+  },
+  {
+    "path": "nextjs/redistribute.cjs",
+    "size": 3829,
+    "sha256": "7a8de252a31e2361caef5d787e1a11472f7e812eccf0e0a9d2437f4a331bb5cd",
+    "repository_path": "redistribute.cjs"
+  },
+  {
+    "path": "nextjs/SITE-PLAN.md",
+    "size": 4253,
+    "sha256": "d406d2df0367f4c5098bf581f866418a486a8d4a7806508db45acc2e0b2d7a6b",
+    "repository_path": "SITE-PLAN.md"
+  },
+  {
+    "path": "nextjs/tsconfig.json",
+    "size": 561,
+    "sha256": "36fa7e8bc015b293b52eb1146754e2ec77fdc988d4484112ee491edc6584e4dc",
+    "repository_path": "tsconfig.json"
+  },
+  {
+    "path": "nextjs/app/globals.css",
+    "size": 9356,
+    "sha256": "3bfd6149b2b1ddd488ce320f40dfc351df1a225627c7405c8101332947a8d15d",
+    "repository_path": "app/globals.css"
+  },
+  {
+    "path": "nextjs/app/icon.svg",
+    "size": 237,
+    "sha256": "6f16ef239befdab2cca97ea5c5488f31b12f5cee96f945d227b1a0bb0a597a93",
+    "repository_path": "app/icon.svg"
+  },
+  {
+    "path": "nextjs/app/layout.tsx",
+    "size": 1813,
+    "sha256": "da2b22575f70415384191af18668fa062c2f09becb519b48f5f9baf0aafca6ec",
+    "repository_path": "app/layout.tsx"
+  },
+  {
+    "path": "nextjs/app/page.tsx",
+    "size": 18154,
+    "sha256": "583ca6c8b3a26544cca6f03c442d140acd8399a5d91026dd4ab2c96b1a574083",
+    "repository_path": "app/page.tsx"
+  },
+  {
+    "path": "nextjs/app/robots.ts",
+    "size": 208,
+    "sha256": "11fafe37095b2a8f91d4699140d6968880649f514cb13f0f564d4ca4e588c3da",
+    "repository_path": "app/robots.ts"
+  },
+  {
+    "path": "nextjs/app/sitemap.ts",
+    "size": 778,
+    "sha256": "d8da87610e53609345eb3c4f909ea480591b581bd0e554246450548b20032090",
+    "repository_path": "app/sitemap.ts"
+  },
+  {
+    "path": "nextjs/app/about/page.tsx",
+    "size": 3669,
+    "sha256": "0f0517e2c1e7ea9439044da6c6c2e9fd25ef73b77e6d0e3f41ecde12fd1e62ee",
+    "repository_path": "app/about/page.tsx"
+  },
+  {
+    "path": "nextjs/app/accessibility/page.tsx",
+    "size": 2625,
+    "sha256": "30cf986e6d104254ceb055229e07659dd6e21558a1b90a101d1e0fc07729c09d",
+    "repository_path": "app/accessibility/page.tsx"
+  },
+  {
+    "path": "nextjs/app/account/page.tsx",
+    "size": 5572,
+    "sha256": "74cc9de9e429361e293758b9cb2ede1fe9197155ac67c85f5abf09a738d910fc",
+    "repository_path": "app/account/page.tsx"
+  },
+  {
+    "path": "nextjs/app/api/auth/login/route.ts",
+    "size": 179,
+    "sha256": "f77eea0f00011a7786b935d0259ab89768e820de60778e260f037bb0090fb906",
+    "repository_path": "app/api/auth/login/route.ts"
+  },
+  {
+    "path": "nextjs/app/api/auth/logout/route.ts",
+    "size": 655,
+    "sha256": "551bc01fa63c33b5caf393d2d49803d43a445ef5a98a5cf19093860ed732b531",
+    "repository_path": "app/api/auth/logout/route.ts"
+  },
+  {
+    "path": "nextjs/app/api/auth/me/route.ts",
+    "size": 423,
+    "sha256": "1a8a33f1ef1869ee56120cffc4c079ce9a36104f41ca00506b518f85fbb59d41",
+    "repository_path": "app/api/auth/me/route.ts"
+  },
+  {
+    "path": "nextjs/app/api/auth/register/route.ts",
+    "size": 182,
+    "sha256": "b0b1c75ed7374aca7c022c966db99a8fd6c5b3036a14eca56a5c8c888e3be7cf",
+    "repository_path": "app/api/auth/register/route.ts"
+  },
+  {
+    "path": "nextjs/app/api/categories/route.ts",
+    "size": 355,
+    "sha256": "acb215bdb4e8bc5c8c0cd057194e32fc98b8da7a7438257c6d0aa43358243546",
+    "repository_path": "app/api/categories/route.ts"
+  },
+  {
+    "path": "nextjs/app/api/products/route.ts",
+    "size": 973,
+    "sha256": "38f5392b3d58180ccd505c0ef2301528e24765b5de21651cab8547f7ee0429ae",
+    "repository_path": "app/api/products/route.ts"
+  },
+  {
+    "path": "nextjs/app/api/search/route.ts",
+    "size": 642,
+    "sha256": "d30ad9d0be2f1d7832828b202bd3011a095336a424554e19b7f57028fa68cc4a",
+    "repository_path": "app/api/search/route.ts"
+  },
+  {
+    "path": "nextjs/app/bath-guide/page.tsx",
+    "size": 3108,
+    "sha256": "af360301543184e2ce5d3715354e77aff6c737188ce464c8703dd7c7ded15274",
+    "repository_path": "app/bath-guide/page.tsx"
+  },
+  {
+    "path": "nextjs/app/cart/page.tsx",
+    "size": 4091,
+    "sha256": "0dafe4eb880f458d2a841bb2755042782379fc6fe8f2a7afc19facc0fe015e9d",
+    "repository_path": "app/cart/page.tsx"
+  },
+  {
+    "path": "nextjs/app/checkout/page.tsx",
+    "size": 14860,
+    "sha256": "2fef0b6b3fd9c616b0744cec49fec5d115fe628715c0012e88974237a8806f28",
+    "repository_path": "app/checkout/page.tsx"
+  },
+  {
+    "path": "nextjs/app/contact/page.tsx",
+    "size": 1041,
+    "sha256": "b1a7cf16e600a9c4145c6e6a48024678f476dbc13972999b329c3705e0ab1c68",
+    "repository_path": "app/contact/page.tsx"
+  },
+  {
+    "path": "nextjs/app/cookie-policy/page.tsx",
+    "size": 3191,
+    "sha256": "5a390ac03151322fe5da926575b4df0ba45e22c3a6dddd8266f13bad985c6501",
+    "repository_path": "app/cookie-policy/page.tsx"
+  },
+  {
+    "path": "nextjs/app/faq/page.tsx",
+    "size": 5396,
+    "sha256": "098dadbad14f58ac9812412d4fdc8ed50d319c52f561d9809c02a0051581de33",
+    "repository_path": "app/faq/page.tsx"
+  },
+  {
+    "path": "nextjs/app/login/page.tsx",
+    "size": 4039,
+    "sha256": "7680f0abcb55de3de00b025769ea9300423a0a5a3756b70246002a75eae7ea54",
+    "repository_path": "app/login/page.tsx"
+  },
+  {
+    "path": "nextjs/app/privacy/page.tsx",
+    "size": 7245,
+    "sha256": "6baaf3402a6e5b706be2a2f88f094577d9185b751b2ebf6ec522b4f81fd0a696",
+    "repository_path": "app/privacy/page.tsx"
+  },
+  {
+    "path": "nextjs/app/product/[id]/page.tsx",
+    "size": 1633,
+    "sha256": "de65e084b1d10323ce2320386f3eb95b6fcc23543a95253a3bd12dd2a3c479b6",
+    "repository_path": "app/product/[id]/page.tsx"
+  },
+  {
+    "path": "nextjs/app/product/[id]/ProductDetailClient.tsx",
+    "size": 14053,
+    "sha256": "2a2f9cb662e04dfa500f13e1172a75ee53b8c3cb4e69c0f2ff9a9d074ed06c72",
+    "repository_path": "app/product/[id]/ProductDetailClient.tsx"
+  },
+  {
+    "path": "nextjs/app/prop65/page.tsx",
+    "size": 3778,
+    "sha256": "ed98b31f175e9812e0644fa55b028f4d1c1e4d5257ddc05eaecbb1dc227dfbab",
+    "repository_path": "app/prop65/page.tsx"
+  },
+  {
+    "path": "nextjs/app/refund/page.tsx",
+    "size": 3778,
+    "sha256": "be6587bd94108ccb2445fedb6de252f010f9df8a4d63f95b73bc9baf4e577472",
+    "repository_path": "app/refund/page.tsx"
+  },
+  {
+    "path": "nextjs/app/register/page.tsx",
+    "size": 5685,
+    "sha256": "f47d1be7c7ffdde3af4eb60279ed7db107397e6fa7e41e7907435bd7e0f7d9fc",
+    "repository_path": "app/register/page.tsx"
+  },
+  {
+    "path": "nextjs/app/returns/page.tsx",
+    "size": 3658,
+    "sha256": "d717a228861f43f02ac7fbdd187ab0ab41a2c7e7778bc3d885e19d583bf10c20",
+    "repository_path": "app/returns/page.tsx"
+  },
+  {
+    "path": "nextjs/app/search/page.tsx",
+    "size": 355,
+    "sha256": "536661fc344f848da4305702d44f51ba63564531103e97bc47e9cc3a6333583f",
+    "repository_path": "app/search/page.tsx"
+  },
+  {
+    "path": "nextjs/app/search/SearchContent.tsx",
+    "size": 2174,
+    "sha256": "91d2e8aec83a9b3fb2ecda37e594e92a7c9a503afc6537402416c0f3e442a578",
+    "repository_path": "app/search/SearchContent.tsx"
+  },
+  {
+    "path": "nextjs/app/shipping/page.tsx",
+    "size": 3878,
+    "sha256": "bde97e73c5a85b500d37d2c5ed19f4cd9924a7c3cf60ac116fc7377dc176efc5",
+    "repository_path": "app/shipping/page.tsx"
+  },
+  {
+    "path": "nextjs/app/shop/page.tsx",
+    "size": 347,
+    "sha256": "e941c4946bcf51f5a1e251f5b4ba88ce099c961a7dbc896eb99a5158449c59ef",
+    "repository_path": "app/shop/page.tsx"
+  },
+  {
+    "path": "nextjs/app/shop/ShopContent.tsx",
+    "size": 3824,
+    "sha256": "8565dcd0cf419a4265f78a025048d8e040234d80d242afff5e68430fca791e2b",
+    "repository_path": "app/shop/ShopContent.tsx"
+  },
+  {
+    "path": "nextjs/app/terms/page.tsx",
+    "size": 10780,
+    "sha256": "59a9bb5799ca70b0a3c2358452f82e933bb0de301392bae063fcc5b9192dfedb",
+    "repository_path": "app/terms/page.tsx"
+  },
+  {
+    "path": "nextjs/app/warranty/page.tsx",
+    "size": 3168,
+    "sha256": "f3a980a9ee2180045cad78139e0757aa59c30c95617911cf9cccc2b4436dfd16",
+    "repository_path": "app/warranty/page.tsx"
+  },
+  {
+    "path": "nextjs/components/AuthSession.tsx",
+    "size": 222,
+    "sha256": "ecbea5c2358704bf3aad842ea9c8a868f954981a53d015485e65d8e7eaf9cff0",
+    "repository_path": "components/AuthSession.tsx"
+  },
+  {
+    "path": "nextjs/components/Reveal.tsx",
+    "size": 99,
+    "sha256": "3d7796548c132781be993484f0a8fdb3cb4235b67d2f77de551ca4ace50b7b7f",
+    "repository_path": "components/Reveal.tsx"
+  },
+  {
+    "path": "nextjs/components/animations/RevealOnScroll.tsx",
+    "size": 597,
+    "sha256": "0177ecb7ae526218afab80464722a7e16897061ca75c8d326b3742a44c69012d",
+    "repository_path": "components/animations/RevealOnScroll.tsx"
+  },
+  {
+    "path": "nextjs/components/cart/CartDrawer.tsx",
+    "size": 6344,
+    "sha256": "2da08b6ef49d57f2b053ee6ff768fe7f34d85002ea130b2205e6300573447386",
+    "repository_path": "components/cart/CartDrawer.tsx"
+  },
+  {
+    "path": "nextjs/components/layout/CookieBanner.tsx",
+    "size": 1666,
+    "sha256": "bc0df5810d193a762fcd665dbccc4f1cfd3dc91b4a710bab518eb079e5a79416",
+    "repository_path": "components/layout/CookieBanner.tsx"
+  },
+  {
+    "path": "nextjs/components/layout/Footer.tsx",
+    "size": 6213,
+    "sha256": "d90bc177eb58044b54a1f39a78e6ff102b683bb3880652a4a0f2b83e7b492286",
+    "repository_path": "components/layout/Footer.tsx"
+  },
+  {
+    "path": "nextjs/components/layout/Header.tsx",
+    "size": 6594,
+    "sha256": "1a5ae0ad21552c8b24f0cfbe2c5a5aa9b4a8e9a24ae761a512ef62e56fa2f55e",
+    "repository_path": "components/layout/Header.tsx"
+  },
+  {
+    "path": "nextjs/components/product/ProductCard.tsx",
+    "size": 4418,
+    "sha256": "b3a3eddc0a5e871e292843d45377b27ca9900f4007a1a7ec7ee3cbf570b5c053",
+    "repository_path": "components/product/ProductCard.tsx"
+  },
+  {
+    "path": "nextjs/components/ui/button.tsx",
+    "size": 1493,
+    "sha256": "5575ebb5e445a2bd32bc627d1b7f84c4dc1e2f0b1b1ed0ea6b0c428b16b30862",
+    "repository_path": "components/ui/button.tsx"
+  },
+  {
+    "path": "nextjs/components/ui/Toast.tsx",
+    "size": 2090,
+    "sha256": "24b6fd34566b0703426e371d3cf6f8e5f1a8262cb5e3aa1d3adbc310de6c1dd4",
+    "repository_path": "components/ui/Toast.tsx"
+  },
+  {
+    "path": "nextjs/config/site.ts",
+    "size": 2181,
+    "sha256": "4e2573f2d82a4bb9f85db39b3c020ed43f7d57597311e471369e8f587b92e3ff",
+    "repository_path": "config/site.ts"
+  },
+  {
+    "path": "nextjs/lib/format.ts",
+    "size": 314,
+    "sha256": "f053081a20c9a0a460bcc9557e53703c9f65df3caff53ebf147192babb2752d8",
+    "repository_path": "lib/format.ts"
+  },
+  {
+    "path": "nextjs/lib/utils.ts",
+    "size": 168,
+    "sha256": "982bf16c5d13d9ab58c3d3a6485c39fe44f3796f8f5163d880f8818432b22ee0",
+    "repository_path": "lib/utils.ts"
+  },
+  {
+    "path": "nextjs/lib/api/client.ts",
+    "size": 717,
+    "sha256": "6246f374e33a6f684bd5634b8b5e3b402c864646a6a2435edc6db00747a09a06",
+    "repository_path": "lib/api/client.ts"
+  },
+  {
+    "path": "nextjs/lib/api/types.ts",
+    "size": 718,
+    "sha256": "0bccfa4ae98355c05307d1c5e5951386e777f3e232e8830f4c70b538f964f678",
+    "repository_path": "lib/api/types.ts"
+  },
+  {
+    "path": "nextjs/lib/data/products.ts",
+    "size": 295060,
+    "sha256": "db8dc699ff5f5d0f3565963c5d69dabeddd5109ac6052381926d7929a6c71763",
+    "repository_path": "lib/data/products.ts"
+  },
+  {
+    "path": "nextjs/lib/server/auth-http.ts",
+    "size": 2514,
+    "sha256": "192aa3d6391c7c700323c6ecde4c3e78cb19d5e63f832c1b85785dbd206501f2",
+    "repository_path": "lib/server/auth-http.ts"
+  },
+  {
+    "path": "nextjs/lib/server/auth.cjs",
+    "size": 3143,
+    "sha256": "190fe86ed272217a7ecaeae22e5bae54fed9bdb829cf73165baf733c1b70aa0d",
+    "repository_path": "lib/server/auth.cjs"
+  },
+  {
+    "path": "nextjs/lib/server/auth.d.cts",
+    "size": 561,
+    "sha256": "c6fed9a65adb678ddfb71e6f45e0c883a3f08b91b27fda87ecbc1c8398cd03fe",
+    "repository_path": "lib/server/auth.d.cts"
+  },
+  {
+    "path": "nextjs/lib/store/auth.ts",
+    "size": 1727,
+    "sha256": "c0f6dff346f464b416d52ec49548336d8ab9b287d4ffb2379c4c5bcf1f617336",
+    "repository_path": "lib/store/auth.ts"
+  },
+  {
+    "path": "nextjs/lib/store/cart.ts",
+    "size": 2469,
+    "sha256": "89acf742530845cf48ec65d51714f34a41df91486dbea0e07265cf1b1328c956",
+    "repository_path": "lib/store/cart.ts"
+  },
+  {
+    "path": "nextjs/lib/store/ui.ts",
+    "size": 303,
+    "sha256": "70a45fa7bb7885b7c450c3e074ef7b422ee33a39059f93e1e2edcf0f68e69842",
+    "repository_path": "lib/store/ui.ts"
+  },
+  {
+    "path": "nextjs/tests/auth.test.cjs",
+    "size": 1782,
+    "sha256": "aceb303b11b13ed546ce7d2797c79ab5933893d017a599b7afcda57c7a5facc7",
+    "repository_path": "tests/auth.test.cjs"
+  },
+  {
+    "path": "nextjs/tests/home-ui-regression.test.cjs",
+    "size": 1439,
+    "sha256": "30bd028481481e2c44779c096c6415ea65e04cb148cc165aca6c14153852e941",
+    "repository_path": "tests/home-ui-regression.test.cjs"
+  }
+]

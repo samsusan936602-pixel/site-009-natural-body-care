@@ -4,7 +4,7 @@ export default function ShippingPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--teal)]">Shipping Policy</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: July 31, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 20, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Shipping Area</h2>
         <p>We ship to addresses within the United States only. This includes all 50 states, Puerto Rico, and U.S. territories. We do not ship internationally at this time.</p>
@@ -20,10 +20,10 @@ export default function ShippingPage() {
         </ul>
 
         <h2>4. PO Box Delivery</h2>
-        <p>We ship to PO Boxes via USPS. Select "Standard Shipping" at checkout for PO Box delivery. Expedited and overnight options may not be available for PO Box addresses.</p>
+        <p>We ship to PO Boxes via USPS. Select &quot;Standard Shipping&quot; at checkout for PO Box delivery. Expedited and overnight options may not be available for PO Box addresses.</p>
 
         <h2>5. APO/FPO/DPO Addresses</h2>
-        <p>We ship to military addresses (APO, FPO, DPO) via USPS Priority Mail. Delivery times may be longer due to military mail handling. Select "Standard Shipping" for APO/FPO/DPO addresses.</p>
+        <p>We ship to military addresses (APO, FPO, DPO) via USPS Priority Mail. Delivery times may be longer due to military mail handling. Select &quot;Standard Shipping&quot; for APO/FPO/DPO addresses.</p>
 
         <h2>6. Hawaii and Alaska</h2>
         <p>We ship to Hawaii and Alaska with an additional surcharge of $5.00 per order. Delivery times may be extended by 2-3 business days. Expedited shipping is available at an additional cost.</p>
@@ -38,7 +38,7 @@ export default function ShippingPage() {
         <p>If your package is lost in transit, contact us within 30 days of the expected delivery date. We will work with the carrier to locate the package or arrange a replacement or refund. See our <a href="/refund" className="link-underline">Refund Policy</a> for details.</p>
 
         <h2>10. Order Tracking</h2>
-        <p>Once your order ships, you will receive a tracking number via email. You can track your package using the carrier's website. No account is required to receive tracking information.</p>
+        <p>Once your order ships, you will receive a tracking number via email. You can track your package using the carrier&apos;s website. No account is required to receive tracking information.</p>
 
         <h2>11. Incorrect Address</h2>
         <p>You are responsible for providing an accurate shipping address. If a package is returned to us due to an incorrect address, we will contact you to arrange re-shipment. Additional shipping charges may apply. Contact {siteConfig.email} within 2 hours of placing your order to request an address correction.</p>

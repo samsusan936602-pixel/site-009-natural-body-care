@@ -8,12 +8,12 @@ export function CookieBanner() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const consent = localStorage.getItem("terra-bath-cookie-consent");
+    const consent = localStorage.getItem("john-varelix-cookie-consent");
     if (!consent) setShow(true);
   }, []);
 
   const handleAccept = () => {
-    localStorage.setItem("terra-bath-cookie-consent", "necessary-only");
+    localStorage.setItem("john-varelix-cookie-consent", "necessary-only");
     setShow(false);
   };
 

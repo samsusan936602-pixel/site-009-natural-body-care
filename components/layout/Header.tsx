@@ -19,12 +19,12 @@ export function Header() {
   return (
     <>
       <div className="bg-[var(--teal)] px-4 py-2 text-center text-xs text-white/80">
-        Free US shipping on orders over ${siteConfig.shipping.freeThreshold} · Ingredient lists on every product
+        Free US shipping on orders over ${siteConfig.shipping.freeThreshold} · Product details and selected care essentials
       </div>
       <header className="sticky top-0 z-50 capsule-nav mx-auto max-w-7xl mt-3">
         <div className="flex items-center justify-between px-5 py-3">
           <Link href="/" className="font-[var(--font-display)] text-xl font-semibold text-[var(--teal)]">
-            Terra Bath
+            JOHN VARELIX
           </Link>
           <nav className="hidden items-center gap-6 lg:ml-5 lg:flex">
             {navLinks.map((link) => (

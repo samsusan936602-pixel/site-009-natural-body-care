@@ -41,15 +41,14 @@ export default function ProductDetailClient({ product }: { product: Product }) {
   const selectedVariant = useMemo<ProductVariant | undefined>(() => {
     if (!hasScent && !hasSize) {
       // Single variant or flat-title variants
-      const avail = product.variants.find(v => v.available);
-      return avail || product.variants[0];
+      return product.variants[selectedVariantIdx];
     }
     return product.variants.find(v => {
       const scentMatch = !hasScent || v.scent === selectedScent;
       const sizeMatch = !hasSize || v.size === selectedSize;
       return scentMatch && sizeMatch;
-    }) || product.variants.find(v => v.available);
-  }, [product, hasScent, hasSize, selectedScent, selectedSize]);
+    });
+  }, [product, hasScent, hasSize, selectedScent, selectedSize, selectedVariantIdx]);
 
   const isAvailable = selectedVariant?.available ?? false;
   const relatedProducts = products.filter((p) => p.categorySlug === product.categorySlug && p.id !== product.id).slice(0, 4);

@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
-import { Mail, MapPin, Phone, Check, ShieldCheck } from "lucide-react";
+import { Mail, MapPin, ShieldCheck } from "lucide-react";
 import {
   FaApplePay,
   FaCcAmex,
@@ -28,7 +27,7 @@ function PaymentMarks() {
   return (
     <div className="flex flex-wrap items-center justify-center gap-3 sm:justify-start">
       <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/40">
-        Payment methods
+        Planned payment methods
       </span>
       <ul className="flex flex-wrap items-center justify-center gap-2 sm:justify-start" aria-label="Payment method logos">
         {paymentMethods.map(({ label, icon: Icon, className }) => (
@@ -50,28 +49,24 @@ function CheckoutStatus() {
   return (
     <div
       className="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-2 text-xs text-white/60"
-      aria-label="Demo checkout. No payment processed."
+      aria-label="Online payments coming soon."
     >
       <ShieldCheck size={16} className="shrink-0 text-[var(--accent)]" aria-hidden="true" />
-      <span><strong className="font-semibold text-white/80">Demo checkout</strong> · No payment processed</span>
+      <span><strong className="font-semibold text-white/80">Payments coming soon</strong> · No payment processed</span>
     </div>
   );
 }
 
 export function Footer() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-
   return (
     <footer className="mt-auto bg-[var(--teal-dark)] text-white/80">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1.5fr]">
           <div>
-            <h3 className="font-[var(--font-display)] text-xl font-semibold text-white">Terra Bath</h3>
+            <h3 className="font-[var(--font-display)] text-xl font-semibold text-white">JOHN VARELIX</h3>
             <p className="mt-3 max-w-xs text-sm leading-6 text-white/60">{siteConfig.description}</p>
             <div className="mt-4 space-y-2 text-xs text-white/50">
               <div className="flex items-start gap-2"><MapPin size={14} className="mt-0.5 shrink-0" /> <span>{siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}</span></div>
-              <div className="flex items-center gap-2"><Phone size={14} /> <span>{siteConfig.phone}</span></div>
               <div className="flex items-center gap-2"><Mail size={14} /> <span>{siteConfig.email}</span></div>
             </div>
           </div>
@@ -108,31 +103,9 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-white/40">Newsletter</h4>
-            <p className="mt-4 text-sm text-white/60">Get ingredient guides and new arrivals.</p>
-            {subscribed ? (
-              <div className="mt-3 flex items-center gap-2 text-sm font-semibold text-[var(--accent)]">
-                <Check size={16} /> You are on the list.
-              </div>
-            ) : (
-              <form
-                className="mt-3 flex flex-col gap-2 sm:flex-row"
-                onSubmit={(e) => { e.preventDefault(); if (email) setSubscribed(true); }}
-              >
-                <input
-                  type="email"
-                  required
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Email address"
-                  className="min-w-0 flex-1 rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white outline-none placeholder:text-white/30 focus:border-[var(--accent)]"
-                  aria-label="Email address"
-                />
-                <button type="submit" className="rounded-lg bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[var(--accent-hover)]">
-                  Subscribe
-                </button>
-              </form>
-            )}
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-white/40">Get in touch</h4>
+<p className="mt-4 text-sm text-white/60">Questions about our products? Our support team can help.</p>
+            <a href={`mailto:${siteConfig.email}`} className="mt-3 inline-block text-sm underline">{siteConfig.email}</a>
           </div>
         </div>
         <div className="mt-12 flex flex-col items-center gap-5 border-t border-white/10 pt-6 sm:flex-row sm:flex-wrap sm:justify-start">

@@ -25,8 +25,8 @@ export default function RegisterPage() {
       setError("Passwords do not match.");
       return;
     }
-    if (password.length < 6) {
-      setError("Password must be at least 6 characters.");
+    if (password.length < 12) {
+      setError("Password must be at least 12 characters.");
       return;
     }
 
@@ -101,7 +101,7 @@ export default function RegisterPage() {
               onChange={(e) => setPassword(e.target.value)}
               required
               disabled={loading}
-              placeholder="At least 6 characters"
+              placeholder="At least 12 characters"
               className="input-brand w-full pl-10"
             />
           </div>
@@ -133,7 +133,7 @@ export default function RegisterPage() {
       </form>
 
       <div className="mt-6 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] px-4 py-3 text-xs text-[var(--text-muted)]">
-        Development preview — authentication is mock only. No real credentials are stored or processed.
+        Your account is stored securely by JOHN VARELIX LLC. Passwords are never stored in plain text.
       </div>
 
       <p className="mt-4 text-center text-sm text-[var(--text-muted)]">

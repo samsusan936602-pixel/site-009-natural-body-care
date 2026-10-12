@@ -4,7 +4,7 @@ export default function AccessibilityPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--teal)]">Accessibility Statement</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: July 31, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 20, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Our Commitment</h2>
         <p>{siteConfig.legal.companyName} is committed to making our website accessible to all users, including those with disabilities. We aim to comply with the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA and the Americans with Disabilities Act (ADA).</p>

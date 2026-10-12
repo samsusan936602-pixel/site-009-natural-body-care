@@ -4,13 +4,13 @@ export default function ReturnsPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--teal)]">Returns Policy</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: July 31, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 20, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Return Window</h2>
         <p>We accept returns within {siteConfig.returnsWindowDays} days of delivery. Items must be unused, in their original packaging, and in the same condition as received. This {siteConfig.returnsWindowDays}-day window is also referenced in our <a href="/terms" className="link-underline">Terms of Service</a> and <a href="/refund" className="link-underline">Refund Policy</a>.</p>
 
         <h2>2. Non-Returnable Items</h2>
-        <p>The following items are not eligible for returns for hygiene reasons: (a) opened soaps, shampoos, or body care products; (b) used deodorants; (c) items marked "final sale." If you received a damaged or defective item, contact us immediately — these are handled separately (see Section 5).</p>
+        <p>The following items are not eligible for returns for hygiene reasons: (a) opened soaps, shampoos, or body care products; (b) used deodorants; (c) items marked &quot;final sale.&quot; If you received a damaged or defective item, contact us immediately — these are handled separately (see Section 5).</p>
 
         <h2>3. How to Start a Return</h2>
         <p>Email {siteConfig.email} with your order number and the item(s) you wish to return. We will respond within 1-2 business days with a return authorization and instructions.</p>

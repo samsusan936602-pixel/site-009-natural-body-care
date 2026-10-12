@@ -65,6 +65,6 @@ export const useCartStore = create<CartState>()(
       totalItems: () => get().items.reduce((sum, i) => sum + i.quantity, 0),
       subtotal: () => get().items.reduce((sum, i) => sum + i.price * i.quantity, 0),
     }),
-    { name: "terra-bath-cart" },
+    { name: "john-varelix-cart-v1" },
   ),
 );

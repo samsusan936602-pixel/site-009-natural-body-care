@@ -4,7 +4,7 @@ export default function RefundPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--teal)]">Refund Policy</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: July 31, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 20, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Refund Eligibility</h2>
         <p>Refunds are issued for items returned within {siteConfig.returnsWindowDays} days of delivery that meet the condition requirements in our <a href="/returns" className="link-underline">Returns Policy</a>. Refunds are also issued for canceled orders and damaged or defective items.</p>
@@ -25,7 +25,7 @@ export default function RefundPage() {
         <p>Orders can be canceled within 2 hours of placement for a full refund. Contact {siteConfig.email} with your order number. After 2 hours, the order enters processing and may not be cancelable. If the order has already shipped, it must be returned per our <a href="/returns" className="link-underline">Returns Policy</a>.</p>
 
         <h2>7. Non-Refundable Items</h2>
-        <p>The following are not eligible for refunds: (a) opened personal care products for hygiene reasons; (b) items returned after the {siteConfig.returnsWindowDays}-day window; (c) items marked "final sale"; (d) original shipping charges (except for damaged/defective items). See our <a href="/returns" className="link-underline">Returns Policy</a> Section 2 for the full list.</p>
+        <p>The following are not eligible for refunds: (a) opened personal care products for hygiene reasons; (b) items returned after the {siteConfig.returnsWindowDays}-day window; (c) items marked &quot;final sale&quot;; (d) original shipping charges (except for damaged/defective items). See our <a href="/returns" className="link-underline">Returns Policy</a> Section 2 for the full list.</p>
 
         <h2>8. Damaged or Defective Item Refunds</h2>
         <p>If you receive a damaged or defective item, you are eligible for a full refund or replacement. Contact {siteConfig.email} within 48 hours of delivery with a photo. We will issue a refund or send a replacement at no cost to you, including refund of shipping charges.</p>

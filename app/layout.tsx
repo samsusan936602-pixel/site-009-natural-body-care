@@ -1,3 +1,4 @@
+import { AuthSession } from "@/components/AuthSession";
 import type { Metadata } from "next";
 import { Newsreader, Manrope } from "next/font/google";
 import "./globals.css";
@@ -11,9 +12,10 @@ const displayFont = Newsreader({ variable: "--font-display", subsets: ["latin"],
 const bodyFont = Manrope({ variable: "--font-body", subsets: ["latin"], weight: ["300", "400", "500", "600", "700", "800"] });
 
 export const metadata: Metadata = {
-  title: "Terra Bath — Natural Body Care & Bath Products",
-  description: "Botanical body care made with plant-based ingredients. Natural soap bars, shampoo bars, body mists, bath bombs, deodorants, and lotions.",
-  openGraph: { title: "Terra Bath — Natural Body Care & Bath Products", description: "Botanical body care made with plant-based ingredients.", type: "website", locale: "en_US" },
+  metadataBase: new URL("https://johnvarelix.com"),
+  title: "JOHN VARELIX — Body Care, Skincare & Everyday Essentials",
+  description: "Explore body care, hair care, skin care, fragrance, and curated sets from JOHN VARELIX LLC.",
+  openGraph: { title: "JOHN VARELIX — Body Care, Skincare & Everyday Essentials", description: "Botanical body care made with plant-based ingredients.", type: "website", locale: "en_US" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -21,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-[var(--bg)] text-[var(--text)]">
         <ToastProvider>
+          <AuthSession />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />

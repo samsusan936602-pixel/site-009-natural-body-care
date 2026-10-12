@@ -1,44 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import Link from "next/link";
-import { ArrowRight, Check, Plus, Leaf, Droplets, Sparkles, Heart } from "lucide-react";
+import { ArrowRight, Plus, Leaf, Droplets, Sparkles, Heart } from "lucide-react";
 import { motion } from "framer-motion";
 import { RevealOnScroll } from "@/components/animations/RevealOnScroll";
 import { ProductCard } from "@/components/product/ProductCard";
 import { categories, siteConfig } from "@/config/site";
 import { products } from "@/lib/data/products";
-
-function NewsletterForm() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-  if (subscribed) {
-    return (
-      <div className="flex items-center gap-2 text-sm font-semibold text-[var(--success)]">
-        <Check size={18} aria-hidden="true" />
-        You are on the list. Check your inbox for 15% off.
-      </div>
-    );
-  }
-  return (
-    <form
-      className="flex w-full max-w-md flex-col gap-3 sm:flex-row"
-      onSubmit={(e) => { e.preventDefault(); if (email) setSubscribed(true); }}
-    >
-      <label className="sr-only" htmlFor="newsletter-email">Email address</label>
-      <input
-        id="newsletter-email"
-        type="email"
-        required
-        value={email}
-        onChange={(e) => setEmail(e.target.value)}
-        placeholder="Email address"
-        className="min-w-0 flex-1 rounded-full border border-[var(--border)] bg-white px-5 py-3 text-sm outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent-glow)]"
-      />
-      <button type="submit" className="btn-primary whitespace-nowrap rounded-full px-6 py-3 text-sm">Join the list</button>
-    </form>
-  );
-}
 
 export default function Home() {
   const featuredProducts = useMemo(
@@ -78,7 +47,7 @@ export default function Home() {
                 transition={{ duration: 0.7, delay: 0.16, ease: [0.16, 1, 0.3, 1] }}
                 className="mt-6 max-w-lg text-base leading-7 text-white/70"
               >
-                Soap bars, shampoo bars, body mists, bath bombs, deodorants, and lotions. Ingredient lists on every product page.
+                Explore cleansers, hair care, skin care, deodorants, fragrance, and curated sets. Find an everyday routine that works for you.
               </motion.p>
               <motion.div
                 initial={{ opacity: 0, y: 18 }}
@@ -129,7 +98,7 @@ export default function Home() {
       <section className="border-b border-[var(--border)] bg-[var(--bg)] py-10">
         <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 sm:px-6 lg:grid-cols-4 lg:px-8">
           {[
-            { icon: Leaf, label: "Ingredient transparency", sub: "Full lists on every product" },
+            { icon: Leaf, label: "Product support", sub: "Questions? Ask our support team" },
             { icon: Droplets, label: "Free US shipping", sub: `On orders over $${siteConfig.shipping.freeThreshold}` },
             { icon: Heart, label: `${siteConfig.returnsWindowDays}-day returns`, sub: "Hassle-free return window" },
             { icon: Sparkles, label: "Guest checkout", sub: "No account required" },
@@ -254,13 +223,13 @@ export default function Home() {
               Read the label. That is the brand story.
             </h2>
             <p className="mt-6 max-w-lg text-base leading-7 text-white/70">
-              Every product page lists the materials used. No vague claims about "natural" or "clean" — the ingredient list is right there. You decide what works for your skin.
+              Browse the product details, compare your options, and contact our support team if you need current ingredient or packaging information.
             </p>
             <p className="mt-4 max-w-lg text-base leading-7 text-white/70">
               We source from multiple suppliers and categorize by function, not marketing. Soap belongs in soap. Deodorant belongs in deodorant. The ingredient list tells the rest.
             </p>
             <Link href="/about" className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)] hover:text-white">
-              About Terra Bath <ArrowRight size={16} aria-hidden="true" />
+              About JOHN VARELIX <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </RevealOnScroll>
           <RevealOnScroll delay={0.15}>
@@ -270,7 +239,7 @@ export default function Home() {
               </div>
               <dl className="mt-2 divide-y divide-white/10">
                 <div className="grid grid-cols-[8rem_1fr] gap-4 py-4 text-sm"><dt className="text-white/55">SKU</dt><dd className="font-medium text-white">{heroProduct?.sku || "TRB-SOAP-0001"}</dd></div>
-                <div className="grid grid-cols-[8rem_1fr] gap-4 py-4 text-sm"><dt className="text-white/55">Materials</dt><dd className="font-medium text-white">{heroProduct?.materials.slice(0, 3).join(", ") || "Shea Butter, Essential Oils, Glycerin"}</dd></div>
+                <div className="grid grid-cols-[8rem_1fr] gap-4 py-4 text-sm"><dt className="text-white/55">Category</dt><dd className="font-medium text-white">{heroProduct?.category}</dd></div>
                 <div className="grid grid-cols-[8rem_1fr] gap-4 py-4 text-sm"><dt className="text-white/55">Returns</dt><dd className="font-medium text-white">{siteConfig.returnsWindowDays}-day window for eligible orders</dd></div>
               </dl>
             </div>
@@ -313,10 +282,10 @@ export default function Home() {
       <section className="border-t border-[var(--border)] bg-[var(--accent)] py-16">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 px-4 sm:px-6 lg:flex-row lg:items-center lg:px-8">
           <div>
-            <h2 className="font-[var(--font-display)] text-4xl font-semibold leading-none tracking-[-0.03em] text-white">A useful note, now and then.</h2>
-            <p className="mt-3 max-w-lg text-sm leading-6 text-white/80">Ingredient guides and new arrivals, sent with a first-order offer.</p>
+            <h2 className="font-[var(--font-display)] text-4xl font-semibold leading-none tracking-[-0.03em] text-white">A little help with your routine.</h2>
+            <p className="mt-3 max-w-lg text-sm leading-6 text-white/80">Questions about a product or ingredient? Get in touch with our support team.</p>
           </div>
-          <NewsletterForm />
+          <a href={`mailto:${siteConfig.email}`} className="btn-primary inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm">Email support <ArrowRight size={16} /></a>
         </div>
       </section>
     </>

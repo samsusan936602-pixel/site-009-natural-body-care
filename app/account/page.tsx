@@ -14,9 +14,9 @@ export default function AccountPage() {
   const { items, subtotal } = useCartStore();
   const [loggingOut, setLoggingOut] = useState(false);
 
-  const handleLogout = () => {
+  const handleLogout = async () => {
     setLoggingOut(true);
-    logout();
+    await logout();
     setTimeout(() => {
       setLoggingOut(false);
       router.push("/");
@@ -83,7 +83,7 @@ export default function AccountPage() {
             <Package size={18} className="text-[var(--accent)]" />
             <h2 className="font-[var(--font-display)] text-lg font-semibold text-[var(--teal)]">Orders</h2>
           </div>
-          <p className="mt-2 text-sm text-[var(--text-secondary)]">No orders in this preview.</p>
+          <p className="mt-2 text-sm text-[var(--text-secondary)]">Online ordering will open when payments are enabled.</p>
           <Link href="/shop" className="mt-3 inline-block text-sm font-semibold text-[var(--accent)] hover:underline">Start shopping →</Link>
         </div>
 
@@ -107,7 +107,7 @@ export default function AccountPage() {
       </div>
 
       <div className="mt-6 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] px-4 py-3 text-xs text-[var(--text-muted)]">
-        Development preview — account features are mock only. No real data is stored.
+        Your account details are stored securely on our server.
       </div>
     </div>
   );

@@ -38,7 +38,7 @@ export default function SearchContent() {
         </>
       ) : q ? (
         <div className="mt-8 flex flex-col items-center gap-4 py-12">
-          <p className="text-sm text-[var(--text-secondary)]">No products found for "{q}"</p>
+          <p className="text-sm text-[var(--text-secondary)]">No products found for &quot;{q}&quot;</p>
           <Link href="/shop" className="btn-primary rounded-full px-6 py-3 text-sm">Browse all products</Link>
         </div>
       ) : null}

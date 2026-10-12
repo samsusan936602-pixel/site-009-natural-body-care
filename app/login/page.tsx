@@ -90,7 +90,7 @@ export default function LoginPage() {
       </form>
 
       <div className="mt-6 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] px-4 py-3 text-xs text-[var(--text-muted)]">
-        Development preview — authentication is mock only. No real credentials are stored or processed.
+        Your account is stored securely by JOHN VARELIX LLC. Passwords are never stored in plain text.
       </div>
 
       <p className="mt-4 text-center text-sm text-[var(--text-muted)]">

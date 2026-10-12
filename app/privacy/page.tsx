@@ -4,7 +4,7 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--teal)]">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: July 31, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 20, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Information We Collect</h2>
         <p>We collect information you provide directly: name, email, shipping address, phone number, and order details when you interact with the Site. We also collect technical data automatically, including IP address, browser type, pages visited, and timestamps.</p>
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
         <p>We implement reasonable technical and organizational measures to protect your information, including encryption in transit (TLS) and access controls. However, no method of transmission over the Internet is 100% secure.</p>
 
         <h2>7. Payment Card Information (PCI Compliance)</h2>
-        <p>We do not store payment card information on our servers. Payment processing is handled by third-party payment processors that are PCI DSS compliant. This Site is currently a development preview and no real payment processing occurs.</p>
+        <p>We do not store payment card information on our servers. Payment processing is handled by third-party payment processors that are PCI DSS compliant. Online payment processing is not currently enabled.</p>
 
         <h2>8. Third-Party Service Providers</h2>
         <p>We may share information with third-party processors that provide services on our behalf, including: (a) payment processors; (b) shipping carriers; (c) email service providers; (d) cloud hosting providers. These providers are contractually obligated to protect your information and may only use it to provide services to us.</p>
@@ -46,9 +46,9 @@ export default function PrivacyPage() {
           <li><strong>Right to Limit:</strong> Limit the use of sensitive personal information.</li>
           <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your rights.</li>
         </ul>
-        <p>To exercise these rights, contact {siteConfig.email} with "CCPA Request" in the subject line. We will verify your identity before processing your request.</p>
+        <p>To exercise these rights, contact {siteConfig.email} with &quot;CCPA Request&quot; in the subject line. We will verify your identity before processing your request.</p>
 
-        <h2>12. Children's Privacy (COPPA)</h2>
+        <h2>12. Children&apos;s Privacy (COPPA)</h2>
         <p>Our Site is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, contact {siteConfig.email} and we will delete it promptly. See also our <a href="/terms" className="link-underline">Terms of Service</a> Section 24.</p>
 
         <h2>13. CAN-SPAM Compliance</h2>
@@ -66,8 +66,8 @@ export default function PrivacyPage() {
         <h2>17. Contact</h2>
         <p>Questions about this Privacy Policy? Contact us at {siteConfig.email} or {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. See also our <a href="/terms" className="link-underline">Terms of Service</a>, <a href="/cookie-policy" className="link-underline">Cookie Policy</a>, and <a href="/accessibility" className="link-underline">Accessibility Statement</a>.</p>
 
-        <h2>18. "Do Not Sell My Info" Link</h2>
-        <p>As required by CCPA, a "Do Not Sell My Info" link is available in the footer of every page. Since we do not sell personal information, clicking this link will confirm your preference and record it in our system.</p>
+        <h2>18. &quot;Do Not Sell My Info&quot; Link</h2>
+        <p>As required by CCPA, a &quot;Do Not Sell My Info&quot; link is available in the footer of every page. Since we do not sell personal information, clicking this link will confirm your preference and record it in our system.</p>
 
         <h2>19. Accessibility</h2>
         <p>We are committed to making our Site accessible to all users. See our <a href="/accessibility" className="link-underline">Accessibility Statement</a> for details.</p>

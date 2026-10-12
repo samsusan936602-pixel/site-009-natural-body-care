@@ -1,0 +1,31 @@
+{
+  "matched": 122,
+  "unconfirmed": [
+    {
+      "id": "7507831783537",
+      "title": "Rosemary Hair Duo | Multi-Protein | Travel",
+      "note": "Original catalog title and price retained; unsupported option details removed."
+    },
+    {
+      "id": "7445692678257",
+      "title": "The Body Essentials Mini",
+      "note": "Original catalog title and price retained; unsupported option details removed."
+    },
+    {
+      "id": "8664527372311",
+      "title": "Kristin's Favorite Travel Duo",
+      "note": "Original catalog title and price retained; unsupported option details removed."
+    }
+  ],
+  "products": 125,
+  "removed_template_fields": true,
+  "variants": 268,
+  "categories": {
+    "Sets & Bundles": 38,
+    "Skin & Body Care": 29,
+    "Cleansers & Washes": 21,
+    "Fragrance & Accessories": 15,
+    "Deodorant": 8,
+    "Hair & Scalp Care": 14
+  }
+}

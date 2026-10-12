@@ -4,7 +4,7 @@ export default function WarrantyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--teal)]">Warranty Policy</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: July 31, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 20, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Warranty Period</h2>
         <p>We provide a 1-year warranty from the date of purchase against manufacturing defects for body care tools and accessories (e.g., soap dishes, bath accessories). Consumable products (soaps, lotions, mists, bath bombs, deodorants) are not covered by warranty due to their nature.</p>
